@@ -47,7 +47,12 @@ The options page allows for full control over your search list.
 
 Since this extension is not yet on the Chrome Web Store, you can load it manually:
 
-To Be Updated
+1. Open the **[Releases](https://github.com/JayminGohil/Selection-Search-Extension/releases)** page.  
+2. Download the latest version as a `.zip` file and extract it.  
+3. In Chrome, go to `chrome://extensions`.  
+4. Enable **Developer mode** (toggle in the top-right).  
+5. Click **Load unpacked** and select the extracted folder.  
+6. The extension is now installed — pin it to your toolbar for quick access.  
 
 ---
 
