@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "Selection Search",
+    "version": "1.0",
+    "description": "Search selected text on multiple sites via right click. Made by JayminGohil on github.",
+    "icons": {
+        "48": "icons/icon48.png"
+    },
+    "permissions": [
+        "contextMenus",
+        "storage"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "options_page": "options.html",
+    "action": {
+        "default_popup": "options.html"
+    },
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "logos/*.svg"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}
